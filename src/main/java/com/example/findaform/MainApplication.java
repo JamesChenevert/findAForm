@@ -10,11 +10,11 @@ import java.io.IOException;
 
 public class MainApplication extends Application {
     @Override
-    public void start(Stage stage) throws Exception {
+    public void start(Stage stage) throws IOException {
         System.out.println(getClass());
-        Parent root = FXMLLoader.load(getClass().getResource("/fxml/find_registration_form.fxml"));
+        Parent root = FXMLLoader.load(getClass().getResource("/com/example/findaform/hello-view.fxml"));
         stage.setTitle("Cap & Gown Measurement Registration");
-        stage.setScene(new Scene(root, 800, 500));
+        stage.setScene(new Scene(root, 465, 700));
         stage.show();
     }
 

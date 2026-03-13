@@ -34,57 +34,70 @@
             <Font name="Arial" size="12.0" />
          </font></Label>
         <!-- Add Name Text Field -->
-        <TextField fx:id="studentId" prefHeight="40.0" promptText="Enter student ID" GridPane.columnIndex="1" GridPane.rowIndex="1" maxWidth="300" prefWidth="300"/>
+        <TextField fx:id="studentId" maxWidth="300" prefHeight="40.0" prefWidth="300" promptText="Enter student ID" GridPane.columnIndex="1" GridPane.rowIndex="1" />
         <!-- Add Email Label -->
         <Label text="Full Name :" GridPane.columnIndex="0" GridPane.rowIndex="2">
          <font>
             <Font name="Arial" size="12.0" />
          </font></Label>
         <!-- Add Email Text Field -->
-        <TextField fx:id="fullName" prefHeight="40" promptText="Enter full name" GridPane.columnIndex="1" GridPane.rowIndex="2" maxWidth="300" prefWidth="300"/>
+        <TextField fx:id="fullName" maxWidth="300" prefHeight="40" prefWidth="300" promptText="Enter full name" GridPane.columnIndex="1" GridPane.rowIndex="2" />
         <!-- Add Password Label -->
         <Label text="Shop :" GridPane.columnIndex="0" GridPane.rowIndex="3">
          <font>
             <Font name="Arial" size="12.0" />
          </font></Label>
         <!-- Add Password Field -->
-        <PasswordField fx:id="shop" prefHeight="40" promptText="Enter shop name" GridPane.columnIndex="1" GridPane.rowIndex="3" maxWidth="300" prefWidth="300"/>
+        <TextField fx:id="shop" maxWidth="300" prefHeight="40" prefWidth="300" promptText="Enter shop name" GridPane.columnIndex="1" GridPane.rowIndex="3" />
         <!-- Add Radio Button Label -->
         <Label text="Height (used for the length of gown)" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="6" GridPane.rowSpan="1">
          <font>
             <Font name="Arial" size="15.0" />
          </font></Label>
         <!-- Add Height Radio Buttons -->
-        <RadioButton fx:id="less" text="4'9`` or less" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="7" GridPane.rowSpan="1" />
-        <RadioButton fx:id="fourFootTen" text="4'10`` - 5'" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="8" GridPane.rowSpan="1" />
-        <RadioButton fx:id="fiveFootOne" text="5'1`` - 5'3``" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="9" GridPane.rowSpan="1" />
-        <RadioButton fx:id="fiveFootFour" text="5'4`` - 5'6``" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="10" GridPane.rowSpan="1" />
-        <RadioButton fx:id="fiveFootSeven" text="5'7`` - 5'9``" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="11" GridPane.rowSpan="1" />
-        <RadioButton fx:id="fiveFootTen" text="5'10`` - 6'" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="12" GridPane.rowSpan="1" />
-        <RadioButton fx:id="sixFootOne" text="6'1`` - 6'3``" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="13" GridPane.rowSpan="1" />
-        <RadioButton fx:id="sixFootFour" text="6'4`` - 6'6``" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="14" GridPane.rowSpan="1" />
-        <RadioButton fx:id="sixFootSeven" text="6'7`` - 6'9``" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="15" GridPane.rowSpan="1" />
-        <RadioButton fx:id="otherHeightOption" text="Other :" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="16" GridPane.rowSpan="1" />
-      <TextField fx:id="otherHeight" maxWidth="180" prefHeight="40.0" prefWidth="180" promptText="Enter other height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="RIGHT" GridPane.rowIndex="16" GridPane.rowSpan="1" />
+        <RadioButton fx:id="less" text="4'9`` or less" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="7" GridPane.rowSpan="1">
+         <toggleGroup>
+            <ToggleGroup fx:id="Height" />
+         </toggleGroup></RadioButton>
+        <RadioButton fx:id="fourFootTen" text="4'10`` - 5'" toggleGroup="$Height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="8" GridPane.rowSpan="1" />
+        <RadioButton fx:id="fiveFootOne" text="5'1`` - 5'3``" toggleGroup="$Height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="9" GridPane.rowSpan="1" />
+        <RadioButton fx:id="fiveFootFour" text="5'4`` - 5'6``" toggleGroup="$Height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="10" GridPane.rowSpan="1" />
+        <RadioButton fx:id="fiveFootSeven" text="5'7`` - 5'9``" toggleGroup="$Height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="11" GridPane.rowSpan="1" />
+        <RadioButton fx:id="fiveFootTen" text="5'10`` - 6'" toggleGroup="$Height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="12" GridPane.rowSpan="1" />
+        <RadioButton fx:id="sixFootOne" text="6'1`` - 6'3``" toggleGroup="$Height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="13" GridPane.rowSpan="1" />
+        <RadioButton fx:id="sixFootFour" text="6'4`` - 6'6``" toggleGroup="$Height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="14" GridPane.rowSpan="1" />
+        <RadioButton fx:id="sixFootSeven" text="6'7`` - 6'9``" toggleGroup="$Height" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="15" GridPane.rowSpan="1" />
+
+        <HBox alignment="CENTER_RIGHT" prefHeight="100.0" prefWidth="200.0" spacing="5" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="16" GridPane.rowSpan="1">
+            <RadioButton fx:id="otherHeightOption" text="Other :" toggleGroup="$Height" />
+            <TextField fx:id="otherHeight" maxWidth="180" prefHeight="40.0" prefWidth="180" promptText="Enter other height" />
+        </HBox>
+
         <!-- Add Radio Button Label -->
         <Label text="Weight (used for width of gown and cap)" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="17" GridPane.rowSpan="1">
          <font>
             <Font name="Arial" size="15.0" />
          </font></Label>
         <!-- Add Weight Radio Buttons -->
-        <RadioButton fx:id="oneHundred" text="100 - 129 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="18" GridPane.rowSpan="1" />
-        <RadioButton fx:id="oneHundredThirty" text="130 - 159 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="19" GridPane.rowSpan="1" />
-        <RadioButton fx:id="oneHundredSixty" text="160 - 179 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="20" GridPane.rowSpan="1" />
-        <RadioButton fx:id="oneHundredEighty" text="180 - 199 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="21" GridPane.rowSpan="1" />
-        <RadioButton fx:id="twoHundred" text="200 - 219 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="22" GridPane.rowSpan="1" />
-        <RadioButton fx:id="twoHundredTwenty" text="220 - 229 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="23" GridPane.rowSpan="1" />
-        <RadioButton fx:id="twoHundredThirty" text="230 - 239 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="24" GridPane.rowSpan="1" />
-        <RadioButton fx:id="twoHundredFourty" text="240 - 250 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="25" GridPane.rowSpan="1" />
-        <RadioButton fx:id="twoHundredSixty" text="260 - 279 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="26" GridPane.rowSpan="1" />
-        <RadioButton fx:id="twoHundredEighty" text="280 - 299 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="27" GridPane.rowSpan="1" />
-        <RadioButton fx:id="threeHundred" text="300 - 329 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="28" GridPane.rowSpan="1" />
-        <RadioButton fx:id="otherWeightOption" text=" Other :" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="29" GridPane.rowSpan="1" />
-        <TextField fx:id="otherWeight" maxWidth="180" prefHeight="40.0" prefWidth="180" promptText="Enter other weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="RIGHT" GridPane.rowIndex="29" GridPane.rowSpan="1" />
+        <RadioButton fx:id="oneHundred" text="100 - 129 Ibs" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="18" GridPane.rowSpan="1">
+         <toggleGroup>
+            <ToggleGroup fx:id="Weight" />
+         </toggleGroup></RadioButton>
+        <RadioButton fx:id="oneHundredThirty" text="130 - 159 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="19" GridPane.rowSpan="1" />
+        <RadioButton fx:id="oneHundredSixty" text="160 - 179 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="20" GridPane.rowSpan="1" />
+        <RadioButton fx:id="oneHundredEighty" text="180 - 199 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="21" GridPane.rowSpan="1" />
+        <RadioButton fx:id="twoHundred" text="200 - 219 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="22" GridPane.rowSpan="1" />
+        <RadioButton fx:id="twoHundredTwenty" text="220 - 229 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="23" GridPane.rowSpan="1" />
+        <RadioButton fx:id="twoHundredThirty" text="230 - 239 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="24" GridPane.rowSpan="1" />
+        <RadioButton fx:id="twoHundredFourty" text="240 - 250 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="25" GridPane.rowSpan="1" />
+        <RadioButton fx:id="twoHundredSixty" text="260 - 279 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="26" GridPane.rowSpan="1" />
+        <RadioButton fx:id="twoHundredEighty" text="280 - 299 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="27" GridPane.rowSpan="1" />
+        <RadioButton fx:id="threeHundred" text="300 - 329 Ibs" toggleGroup="$Weight" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="28" GridPane.rowSpan="1" />
+
+        <HBox alignment="CENTER_RIGHT" spacing="5" prefWidth="200.0" GridPane.columnIndex="0" GridPane.columnSpan="7" GridPane.halignment="CENTER" GridPane.rowIndex="29" GridPane.rowSpan="1">
+            <RadioButton fx:id="otherWeightOption" text="Other :" toggleGroup="$Weight"/>
+            <TextField fx:id="otherWeight" maxWidth="180" prefHeight="40.0" prefWidth="180" promptText="Enter other weight"/>
+        </HBox>
 
         <!-- Add Submit Button -->
         <Button fx:id="submitButton" defaultButton="true" onAction="#register" prefHeight="40" prefWidth="100" text="Submit" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="30" GridPane.rowSpan="1">
@@ -97,39 +110,5 @@
                 <Insets bottom="10" top="5" />
             </GridPane.margin>
         </Button>
-      <rowConstraints>
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-         <RowConstraints />
-      </rowConstraints>
     </GridPane>
 </VBox>
